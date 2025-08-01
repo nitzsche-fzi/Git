@@ -1,0 +1,25 @@
+Plot name | dt_ms | ada_current | ada_spike | delta_T | tau_ada_inv | tau_mem_inv | tau_syn_inv | v_th | comments
+tonic spiking | 1 | 2.0 | 0.0 | 2.0 | 30.0 | 50.0 | 200.0 | 20.0 | 
+tonic spiking 2 | 1 | 1.2 | 10.0 | 2.0 | 300.0 | 50.0 | 200.0 | 20.0 | 
+spike frequency adaptation | 1 | 0.1 | 10.0 | 10.0 | 1.0 | 50.0 | 200.0 | 20.0 | 
+spike frequency facilitation | 1 | 0.1 | -10.0 | 10.0 | 1.0 | 50.0 | 200.0 | 20.0 | 
+phasic spiking | 1 | 2.0 | 0.0 | 2.0 | 30.0 | 1000.0 | 200.0 | 8.25 | 
+subthreshold oscillations | 1 | 100.0 | 10.0 | 3.0 | 8.0 | 1000.0 | 200.0 | 6.0 | 
+spike latency | 1 | 10.0 | 10.0 | 1.0 | 5.0 | 50.0 | 10.0 | 3.0 | 
+phasic bursting | 1 | 0.0 | 20.0 | 0.0 | 0.0 | 200.0 | 80.0 | 50.0 | 
+mixed mode | 1 | 1.0 | 20.0 | 1.0 | 5.0 | 200.0 | 80.0 | 50.0 | 
+tonic bursting | 1 | 1.0 | 10.0 | 3.0 | 1.0 | 1000.0 | 50.0 | 0.0 | 10.0 | 20.0 | 
+class 1 excitable bursting | 1 | 1.0 | 10.0 | 3.0 | 1.0 | 1000.0 | 50.0 | 0.0 | 10.0 | 20.0 | 
+class 2 excitable bursting | 1 | 1.0 | 20.0 | 3.0 | 0.1 | 1000.0 | 50.0 | 0.0 | 10.0 | 20.0 | 
+class 2 excitable spiking | 1 | 1.0 | 10.0 | 3.0 | 0.1 | 1000.0 | 50.0 | 0.0 | 10.0 | 0.0 | 
+class 1 excitable spiking | 1 | 10.0 | 5.0 | 0.3 | 1.0 | 50.0 | 50.0 | 0.0 | 10.0 | 0.0 | 
+resonator | 1 | 120.0 | 10.0 | 1.0 | 8.0 | 100.0 | 200.0 | 0.0 | 3.1 | 0.0 | 
+integrator | 1 | 0.0 | 10.0 | 1.0 | 200.0 | 50.0 | 200.0 | 0.0 | 2.0 | 0.0 | 
+rebound spike | 1 | 20.0 | 0.0 | 0.0 | 5.0 | 50.0 | 100.0 | 0.0 | 0.15 | 0.0 | 
+rebound burst | 1 | 20.0 | 0.0 | 0.0 | 5.0 | 50.0 | 100.0 | 0.0 | 0.05 | 0.0 | 
+depolarizing after-potential | 1 | 20.0 | 0.0 | 0.0 | 1.0 | 50.0 | 100.0 | 0.0 | 0.2 | 0.0 | 
+threshold variability | 1 | 30.0 | 10.0 | 1.0 | 5.0 | 50.0 | 10.0 | 0.0 | 3.0 | 0.0 | 
+bistability | 1 | 410.0 | 0.0 | 0.2 | 1.0 | 20.0 | 500.0 | 0.0 | 0.1 | -0.1 | 
+inhibition-induced bursting | 1 | -10.0 | 0.0 | 1.0 | -50.0 | 100.0 | 200.0 | 0.0 | 3.4 | -2.0 | 
+inhibition-induced spiking | 1 | -10.0 | 0.0 | 1.0 | -50.0 | 100.0 | 200.0 | 0.0 | 3.4 | -2.0 | 
+accomodation | 1 | 10.0 | 0.0 | 1.0 | 10.0 | 100.0 | 200.0 | 0.0 | 2.0 | 0.0 | 

@@ -1,0 +1,4 @@
+Plot name | dt_ms | tau_mem_inv | tau_syn_inv | v_th | comments
+tonic spiking | 1 | 60.0 | 836.0 | 18.0 | 
+class 1 excitable | 1 | 100.0 | 100.0 | 8.0 | 
+integrator | 1 | 200.0 | 200.0 | 3.0 | 
